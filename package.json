@@ -1,0 +1,6 @@
+{
+  "name": "data-bag",
+  "description": "Structure for a most minimally predefined uniform JSON object to simplify sending, requesting and retrieving data",
+  "intent": "concept",
+  "version": "1.1.1"
+}

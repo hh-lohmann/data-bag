@@ -2,9 +2,9 @@
 
 # data-bag
 
-Sending, requesting and retrieving data can be managed easier if formalia are predictable and of low complexity. JSON became a big player less due its main purpose of serialisation, but rather by its main usage to transfer "self-containing" objects structures.
+Sending, requesting and retrieving data can be managed easier if formalia are predictable and of low complexity. JSON became a big player less due its main purpose of serialization, but rather by its main usage to transfer "self-containing" objects structures.
 
-A "data-bag" is meant to be a most minimally predefined JSON object to simplify sending, requesting and retrieving data. It may be conceived as passing an arbitrary bag with some content accompanied by a note about what to do with the content on sending, being empty beside a note about what is demanded on requesting, and on being returned will be filled with a note about what was done or the things that were demanded and, in case, a note about problems with fulfilling the send or request wish.
+A "data-bag" is meant to be a most minimally predefined uniform JSON object to simplify sending, requesting and retrieving data. It may be conceived as passing an arbitrary bag with some content accompanied by a note about what to do with the content on sending, being empty beside a note about what is demanded on requesting, and on being returned will be filled with a note about what was done or the things that were demanded and, in case, a note about problems with fulfilling the send or request wish.
 
 
 ## Sending data
